@@ -55,6 +55,48 @@ async def get_status_checks():
     status_checks = await db.status_checks.find().to_list(1000)
     return [StatusCheck(**status_check) for status_check in status_checks]
 
+# Blockchain proxy routes
+@api_router.get("/health")
+async def blockchain_health():
+    async with httpx.AsyncClient() as client:
+        try:
+            response = await client.get("http://localhost:8003/api/health")
+            return response.json()
+        except Exception as e:
+            return {"status": "Error", "message": str(e)}
+
+@api_router.post("/add-product")
+async def add_product(request: Request):
+    async with httpx.AsyncClient() as client:
+        try:
+            body = await request.body()
+            response = await client.post(
+                "http://localhost:8003/api/add-product",
+                content=body,
+                headers={"Content-Type": "application/json"}
+            )
+            return response.json()
+        except Exception as e:
+            return {"error": str(e)}
+
+@api_router.get("/products")
+async def get_products():
+    async with httpx.AsyncClient() as client:
+        try:
+            response = await client.get("http://localhost:8003/api/products")
+            return response.json()
+        except Exception as e:
+            return {"error": str(e)}
+
+@api_router.get("/product/{product_id}")
+async def get_product(product_id: str):
+    async with httpx.AsyncClient() as client:
+        try:
+            response = await client.get(f"http://localhost:8003/api/product/{product_id}")
+            return response.json()
+        except Exception as e:
+            return {"error": str(e)}
+
 # Include the router in the main app
 app.include_router(api_router)
 
