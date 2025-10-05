@@ -329,7 +329,7 @@ app.post('/api/add-product', async (req, res) => {
 });
 
 // Get all products
-app.get('/products', async (req, res) => {
+app.get('/api/products', async (req, res) => {
     try {
         let products = [];
         
