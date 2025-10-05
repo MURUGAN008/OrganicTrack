@@ -15,7 +15,7 @@ import { Toaster } from './components/ui/toaster';
 import { Leaf, Package, Truck, CheckCircle, Clock, Plus, Eye, ExternalLink, Download } from 'lucide-react';
 import './App.css';
 
-const API_BASE_URL = process.env.REACT_APP_BACKEND_URL || 'http://localhost:8002';
+const API_BASE_URL = process.env.REACT_APP_BACKEND_URL ? `${process.env.REACT_APP_BACKEND_URL}/api` : 'http://localhost:8002';
 
 // Header Component
 function Header() {
