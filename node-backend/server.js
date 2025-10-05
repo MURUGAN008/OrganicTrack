@@ -389,7 +389,7 @@ app.get('/api/products', async (req, res) => {
 });
 
 // Get single product
-app.get('/product/:id', async (req, res) => {
+app.get('/api/product/:id', async (req, res) => {
     try {
         const tokenId = req.params.id;
         let product = null;
