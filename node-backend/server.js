@@ -233,7 +233,7 @@ app.get('/health', (req, res) => {
 });
 
 // Add new product
-app.post('/add-product', async (req, res) => {
+app.post('/api/add-product', async (req, res) => {
     try {
         const {
             farmerName,
