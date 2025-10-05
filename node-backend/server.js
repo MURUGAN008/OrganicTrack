@@ -5,7 +5,7 @@ const lighthouse = require('@lighthouse-web3/sdk');
 require('dotenv').config();
 
 const app = express();
-const PORT = process.env.PORT || 8002;
+const PORT = process.env.PORT || 8001;
 
 // Middleware
 app.use(cors());
