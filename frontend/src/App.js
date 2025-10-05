@@ -573,7 +573,7 @@ function ProductDetail({ tokenId }) {
                     value={productUrl}
                     size={200}
                     level="M"
-                    includeMargin={true}
+                    includemargin={true}
                   />
                   <p className="text-sm text-gray-600 mt-4 text-center">
                     Scan to view product details
