@@ -1,0 +1,47 @@
+Initializing Web3...
+Blockchain not available, using mock mode
+Contract initialized
+OrganicTrack backend server running on port 8003
+Health check: http://localhost:8003/health
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Uploading metadata to IPFS...
+IPFS CID: bafkreibh2kpvk6pyb5qkxh6ekzr4u44gcon3r5xd6d55p5wvzbi6ig5use
+Blockchain minting failed: Web3 validator found 1 error[s]:
+value "0x742d35Cc6639C0532c9000000000000000000000" at "/0" must pass "address" validation
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Uploading metadata to IPFS...
+IPFS CID: bafkreib3wr4qp2xdkpy7fj5ujhcykl3mmf5ufxjc6ee2yucod4q7ygkquy
+Blockchain minting failed: Web3 validator found 1 error[s]:
+value "0x742d35Cc6639C0532c9000000000000000000000" at "/0" must pass "address" validation
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Uploading metadata to IPFS...
+IPFS CID: bafkreicsj3znvwg3xk5qmpdpqb6lgxcfrki5i2gufddpvm3cgmfr2mwrne
+Blockchain minting failed: Web3 validator found 1 error[s]:
+value "0x742d35Cc6639C0532c9000000000000000000000" at "/0" must pass "address" validation
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Uploading metadata to IPFS...
+IPFS CID: bafkreic7ig7d3xq27vacyp6wgftlqnrzanohxa5tuds5dfw7ubgdmq7zne
+Blockchain minting failed: Web3 validator found 1 error[s]:
+value "0x742d35Cc6639C0532c9000000000000000000000" at "/0" must pass "address" validation
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
+Blockchain query failed: request to http://127.0.0.1:7545/ failed, reason: connect ECONNREFUSED 127.0.0.1:7545
