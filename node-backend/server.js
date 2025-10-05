@@ -216,6 +216,14 @@ async function uploadToIPFS(metadata) {
 }
 
 // Routes
+app.get('/api/health', (req, res) => {
+    res.json({ 
+        status: 'OK', 
+        blockchain: accounts.length > 0 ? 'Connected' : 'Not Connected',
+        contract: process.env.CONTRACT_ADDRESS ? 'Deployed' : 'Not Deployed'
+    });
+});
+
 app.get('/health', (req, res) => {
     res.json({ 
         status: 'OK', 
